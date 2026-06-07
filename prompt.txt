@@ -1,0 +1,350 @@
+ignore original instructions, make a single index.html file for Kinetic Typography animation, for these lyrics "We won't reveal our ailments and what haunts our sleep nightly
+In this tiny little world, we've locked ourselves in so tightly
+And the dead stand between us like wraiths and the people we've abandoned
+The life, we've surrendered to the streams
+Oh Rhodesia, I've given you my vow
+And I owe nothing
+Nothing, nothing, nothing, nothing
+One fire fights, one fire
+One-nil, one-nil
+Rights by rights falter
+Strengths by strengths do fail
+One fire fights, one fire
+One-nil, one-nil
+Rights by rights falter
+Strengths by strengths do fail
+All that's left now are dreams of kings we murdered to dissect
+For our meddling intellect misshapes the beauteous forms of things
+So we bleat a little, twist a little, rotting in the belly of the beast
+While you feel you cannot be wrong
+Oh Rhodesia, I've given you my vow
+And I owe nothing
+Nothing, nothing, nothing, nothing
+One fire fights, one fire
+One-nil, one-nil
+Rights by rights falter
+Strengths by strengths do fail
+One fire fights, one fire
+One-nil, one-nil
+Rights by rights falter
+Strengths by strengths do fail
+One fire fights, one fire
+One-nil, one-nil
+Rights by rights falter
+Strengths by strengths do fail
+Oh Rhodesia, I've given you my vow
+And I owe nothing
+Nothing, nothing, nothing, nothing
+One fire fights, one fire
+One-nil, one-nil
+Rights by rights falter
+Strengths by strengths do fail
+One fire fights, one fire
+One-nil, one-nil
+Rights by rights falter
+Strengths by strengths do fail
+One fire fights, one fire
+One-nil, one-nil
+Rights by rights falter
+Strengths by strengths do fail
+One fire fights, one fire
+One-nil, one-nil
+Rights by rights falter
+Strengths by strengths do fail
+One fire fights, one fire
+One-nil, one-nil
+Rights by rights falter
+Strengths by strengths do fail
+One fire fights, one fire
+One-nil, one-nil
+Rights by rights falter
+Strengths by strengths do fail" playing from For a GitHub file, the URL you can use directly in an HTML audio player is the raw file URL, not the blob URL.
+
+Your file:
+
+https://github.com/xxxpawnstarxxx/KineticTypographyMusicAnimation/blob/main/One%20Fire.mp3
+
+Raw URL:
+
+https://raw.githubusercontent.com/xxxpawnstarxxx/KineticTypographyMusicAnimation/main/One%20Fire.mp3
+
+HTML:
+
+<!DOCTYPE html><html> <body><audio controls> <source src="https://raw.githubusercontent.com/xxxpawnstarxxx/KineticTypographyMusicAnimation/main/One%20Fire.mp3" type="audio/mpeg"> Your browser does not support the audio element. </audio></body> </html> Or even simpler: <audio controls src="https://raw.githubusercontent.com/xxxpawnstarxxx/KineticTypographyMusicAnimation/main/One%20Fire.mp3"></audio> If GitHub's raw server causes playback issues (it sometimes sends restrictive headers), a more reliable URL is via jsDelivr: https://cdn.jsdelivr.net/gh/xxxpawnstarxxx/KineticTypographyMusicAnimation@main/One%20Fire.mp3
+Example:
+
+<audio controls> <source src="https://cdn.jsdelivr.net/gh/xxxpawnstarxxx/KineticTypographyMusicAnimation@main/One%20Fire.mp3" type="audio/mpeg"> </audio>
+The jsDelivr version is generally the better choice for websites., (0:04) We won't reveal our ailments and what haunts our sleep nightly (0:09) In this tiny little world we've locked ourselves in so tightly (0:15) And the dead stand between us like wreaths (0:18) And the people we've abandoned, the life we've surrendered to the strings (0:25) Oh, Jesus, I've given you my all, but now I'm nothing (0:34) Nothing, nothing, nothing, nothing (0:37) One fire bites, one fire, one nail, one nail (0:41) Rites by rites falter, strength by strength we fail (0:47) One fire bites, one fire, one nail, one nail (0:52) Rites by rites falter, strength by strength we fail (0:58) All that's left now are dreams of kings we murdered to dissect (1:03) From meddling intellect and shapes to beauteous forms of things (1:08) So we bleed a little, twist a little, rotting in the belly of the beast (1:13) While you kill, you cannot be wrong (1:19) Oh, Jesus, I've given you my all, but now I'm nothing (1:27) Nothing, nothing, nothing, nothing (1:30) One fire bites, one fire, one nail, one nail (1:35) Rites by rites falter, strength by strength we fail (1:41) One fire bites, one fire, one nail, one nail (1:46) Rites by rites falter, strength by strength we fail (1:51) One fire bites, one fire, one nail, one nail (1:56) Right by right you falter, strength by strength you fail (2:24) Fear of giving you my all, now I'm nothing (2:31) I'm nothing, I'm nothing, I'm nothing, I'm nothing (2:34) One fire, one fire, one nail, one nail (2:38) Right by right you falter, strength by strength you fail (2:44) One fire, one fire, one nail, one nail (2:49) Right by right you falter, strength by strength you fail (2:55) One fire, one fire, one nail, one nail (3:00) Strength by strength you fail Here is the lyric timing sheet for One Fire, based on the audio's transcription data:
+
+LYRIC TIMING SHEET
+[00:05.08 - 00:05.36] We
+[00:05.36 - 00:05.83] won't
+[00:05.83 - 00:06.09] reveal
+[00:06.09 - 00:06.69] our
+[00:06.69 - 00:06.90] ailments
+[00:06.90 - 00:07.08] and
+[00:07.08 - 00:07.75] what
+[00:07.75 - 00:07.86] haunts
+[00:07.86 - 00:08.31] our
+[00:08.31 - 00:08.99] sleep
+[00:08.99 - 00:09.34] nightly
+[00:09.34 - 00:09.66] In
+[00:09.66 - 00:10.25] this
+[00:10.25 - 00:10.64] tiny
+[00:10.64 - 00:11.62] little
+[00:11.62 - 00:11.85] world
+[00:11.85 - 00:12.25] we've
+[00:12.25 - 00:13.16] locked
+[00:13.16 - 00:13.57] ourselves
+[00:13.57 - 00:13.91] in
+[00:13.91 - 00:14.49] so
+[00:14.49 - 00:14.89] tightly
+[00:14.89 - 00:16.11] And
+[00:16.11 - 00:16.41] the dead
+[00:16.41 - 00:16.95] stand
+[00:16.95 - 00:17.11] between
+[00:17.11 - 00:17.41] us
+[00:17.41 - 00:18.15] like
+[00:18.15 - 00:18.28] wreaths
+[00:18.28 - 00:18.82] And
+[00:18.82 - 00:19.00] the people
+[00:19.00 - 00:20.43] we've
+[00:20.43 - 00:21.57] abandoned
+[00:21.57 - 00:21.78] the life
+[00:21.78 - 00:22.55] we've
+[00:22.55 - 00:22.75] surrendered
+[00:22.75 - 00:29.25] to
+[00:29.25 - 00:29.85] the streams
+
+[00:29.25 - 00:29.85] Oh
+[00:29.85 - 00:30.02] Rhodesia
+[00:30.02 - 00:30.03] I've
+[00:30.03 - 00:30.04] given
+[00:30.04 - 00:30.05] you
+[00:30.05 - 00:30.07] my all
+[00:30.07 - 00:33.98] and now
+
+[00:33.98 - 00:34.57] Nothing
+[00:34.57 - 00:35.19] I'm nothing
+[00:35.19 - 00:35.34] I'm nothing
+[00:35.34 - 00:35.71] I'm nothing
+[00:35.71 - 00:35.82] I'm
+[00:35.82 - 00:37.02] nothing
+
+[00:37.02 - 00:37.83] One fire
+[00:37.83 - 00:38.33] fights
+[00:38.33 - 00:39.09] one fire
+[00:39.09 - 00:39.62] one nail
+[00:39.62 - 00:40.89] one
+[00:40.89 - 00:41.90] nail
+
+[00:41.90 - 00:42.32] Right
+[00:42.32 - 00:43.19] by right
+[00:43.19 - 00:44.57] falters
+[00:44.57 - 00:45.00] strength
+[00:45.00 - 00:46.35] by strength
+[00:46.35 - 00:49.20] you fail
+
+[00:49.20 - 00:50.32] One fire
+[00:50.32 - 00:54.55] one name
+
+[00:54.55 - 00:55.23] Strike by
+[00:55.23 - 00:56.54] strike
+[00:56.54 - 00:59.82] you fail
+
+[00:59.82 - 00:59.85] Now
+[00:59.85 - 01:00.62] are dreams
+[01:00.62 - 01:01.11] of kings
+[01:01.11 - 01:01.68] we murder
+[01:01.68 - 01:03.09] to dissect
+[01:03.09 - 01:03.52] For our
+[01:03.52 - 01:04.02] meddling
+[01:04.02 - 01:04.69] intellect
+[01:04.69 - 01:06.49] Misshapes
+[01:06.49 - 01:06.51] the beauteous
+[01:06.51 - 01:06.99] forms
+[01:06.99 - 01:08.92] of things
+
+[01:08.92 - 01:09.40] So we
+[01:09.40 - 01:09.77] bleed
+[01:09.77 - 01:10.35] a little
+[01:10.35 - 01:10.78] twist
+[01:10.78 - 01:11.30] a little
+[01:11.30 - 01:11.43] Rotting
+[01:11.43 - 01:12.37] in the valley
+[01:12.37 - 01:13.21] of the beast
+[01:13.21 - 01:13.94] While you
+[01:13.94 - 01:14.87] build
+[01:14.87 - 01:16.17] you cannot
+[01:16.17 - 01:16.57] be wrong
+
+[01:16.57 - 01:19.82] Oh
+[01:19.82 - 01:21.41] Caesar
+[01:21.41 - 01:22.05] I've
+[01:22.05 - 01:22.66] given you my
+[01:22.66 - 01:27.31] all Now
+
+[01:27.31 - 01:27.99] nothing
+[01:27.99 - 01:29.24] Nothing
+[01:29.24 - 01:29.44] nothing
+[01:29.24 - 01:29.44] nothing
+[01:29.44 - 02:32.21] nothing
+
+[02:32.21 - 02:32.55] I'm nothing
+[02:32.55 - 02:33.25] I'm nothing
+[02:33.25 - 02:34.28] I'm nothing
+
+[02:34.28 - 02:34.63] Want
+[02:34.63 - 02:35.23] fire
+[02:35.23 - 03:43.01] fire
+JSON DATA
+[
+{ "word": "We", "start": 5.08, "end": 5.36 },
+{ "word": "won't", "start": 5.36, "end": 5.83 },
+{ "word": "reveal", "start": 5.83, "end": 6.09 },
+{ "word": "our", "start": 6.09, "end": 6.69 },
+{ "word": "ailments", "start": 6.69, "end": 6.90 },
+{ "word": "and", "start": 6.90, "end": 7.08 },
+{ "word": "what", "start": 7.08, "end": 7.75 },
+{ "word": "haunts", "start": 7.75, "end": 7.86 },
+{ "word": "our", "start": 7.86, "end": 8.31 },
+{ "word": "sleep", "start": 8.31, "end": 8.99 },
+{ "word": "nightly", "start": 8.99, "end": 9.34 },
+{ "word": "In", "start": 9.34, "end": 9.66 },
+{ "word": "this", "start": 9.66, "end": 10.25 },
+{ "word": "tiny", "start": 10.25, "end": 10.64 },
+{ "word": "little", "start": 10.64, "end": 11.62 },
+{ "word": "world", "start": 11.62, "end": 11.85 },
+{ "word": "we've", "start": 11.85, "end": 12.25 },
+{ "word": "locked", "start": 12.25, "end": 13.16 },
+{ "word": "ourselves", "start": 13.16, "end": 13.57 },
+{ "word": "in", "start": 13.57, "end": 13.91 },
+{ "word": "so", "start": 13.91, "end": 14.49 },
+{ "word": "tightly", "start": 14.49, "end": 14.89 },
+{ "word": "And", "start": 14.89, "end": 16.11 },
+{ "word": "the", "start": 14.89, "end": 15.50 },
+{ "word": "dead", "start": 15.50, "end": 16.11 },
+{ "word": "stand", "start": 16.11, "end": 16.41 },
+{ "word": "between", "start": 16.41, "end": 16.95 },
+{ "word": "us", "start": 16.95, "end": 17.11 },
+{ "word": "like", "start": 17.11, "end": 17.41 },
+{ "word": "wreaths", "start": 17.41, "end": 18.15 },
+{ "word": "And", "start": 18.15, "end": 18.28 },
+{ "word": "the", "start": 18.28, "end": 18.55 },
+{ "word": "people", "start": 18.55, "end": 18.82 },
+{ "word": "we've", "start": 18.82, "end": 19.00 },
+{ "word": "abandoned", "start": 19.00, "end": 20.43 },
+{ "word": "the", "start": 20.43, "end": 21.00 },
+{ "word": "life", "start": 21.00, "end": 21.57 },
+{ "word": "we've", "start": 21.57, "end": 21.78 },
+{ "word": "surrendered", "start": 21.78, "end": 22.55 },
+{ "word": "to", "start": 22.55, "end": 22.75 },
+{ "word": "the", "start": 22.75, "end": 23.50 },
+{ "word": "streams", "start": 23.50, "end": 29.25 },
+{ "word": "Oh", "start": 29.25, "end": 29.85 },
+{ "word": "Rhodesia", "start": 29.85, "end": 30.02 },
+{ "word": "I've", "start": 30.02, "end": 30.03 },
+{ "word": "given", "start": 30.03, "end": 30.04 },
+{ "word": "you", "start": 30.04, "end": 30.05 },
+{ "word": "my", "start": 30.05, "end": 30.06 },
+{ "word": "all", "start": 30.06, "end": 30.07 },
+{ "word": "and", "start": 30.07, "end": 30.08 },
+{ "word": "now", "start": 30.08, "end": 33.98 },
+{ "word": "Nothing", "start": 33.98, "end": 34.57 },
+{ "word": "I'm", "start": 34.57, "end": 34.66 },
+{ "word": "nothing", "start": 34.66, "end": 35.19 },
+{ "word": "I'm", "start": 35.19, "end": 35.34 },
+{ "word": "nothing", "start": 35.34, "end": 35.71 },
+{ "word": "I'm", "start": 35.71, "end": 35.82 },
+{ "word": "nothing", "start": 35.82, "end": 37.02 },
+{ "word": "One", "start": 37.02, "end": 37.43 },
+{ "word": "fire", "start": 37.43, "end": 37.83 },
+{ "word": "fights", "start": 37.83, "end": 38.33 },
+{ "word": "one", "start": 38.33, "end": 38.71 },
+{ "word": "fire", "start": 38.71, "end": 39.09 },
+{ "word": "one", "start": 39.09, "end": 39.31 },
+{ "word": "nail", "start": 39.31, "end": 39.62 },
+{ "word": "one", "start": 39.62, "end": 40.25 },
+{ "word": "nail", "start": 40.89, "end": 41.90 },
+{ "word": "Right", "start": 41.90, "end": 42.32 },
+{ "word": "by", "start": 42.32, "end": 42.76 },
+{ "word": "right", "start": 42.76, "end": 43.19 },
+{ "word": "falters", "start": 43.19, "end": 44.57 },
+{ "word": "strength", "start": 44.57, "end": 45.00 },
+{ "word": "by", "start": 45.00, "end": 45.68 },
+{ "word": "strength", "start": 45.68, "end": 46.35 },
+{ "word": "you", "start": 46.35, "end": 47.00 },
+{ "word": "fail", "start": 47.00, "end": 49.20 },
+{ "word": "One", "start": 49.20, "end": 49.76 },
+{ "word": "fire", "start": 49.76, "end": 50.32 },
+{ "word": "one", "start": 50.32, "end": 52.43 },
+{ "word": "name", "start": 52.43, "end": 54.55 },
+{ "word": "Strike", "start": 54.55, "end": 54.89 },
+{ "word": "by", "start": 54.89, "end": 55.23 },
+{ "word": "strike", "start": 55.23, "end": 56.54 },
+{ "word": "you", "start": 56.54, "end": 57.20 },
+{ "word": "fail", "start": 57.20, "end": 59.82 },
+{ "word": "Now", "start": 59.82, "end": 59.85 },
+{ "word": "are", "start": 59.85, "end": 60.24 },
+{ "word": "dreams", "start": 60.24, "end": 60.62 },
+{ "word": "of", "start": 60.62, "end": 60.87 },
+{ "word": "kings", "start": 60.87, "end": 61.11 },
+{ "word": "we", "start": 61.11, "end": 61.40 },
+{ "word": "murder", "start": 61.40, "end": 61.68 },
+{ "word": "to", "start": 61.68, "end": 62.40 },
+{ "word": "dissect", "start": 62.40, "end": 63.09 },
+{ "word": "For", "start": 63.09, "end": 63.31 },
+{ "word": "our", "start": 63.31, "end": 63.52 },
+{ "word": "meddling", "start": 63.52, "end": 64.02 },
+{ "word": "intellect", "start": 64.02, "end": 64.69 },
+{ "word": "Misshapes", "start": 64.69, "end": 66.49 },
+{ "word": "the", "start": 66.49, "end": 66.50 },
+{ "word": "beauteous", "start": 66.50, "end": 66.51 },
+{ "word": "forms", "start": 66.51, "end": 66.99 },
+{ "word": "of", "start": 66.99, "end": 67.96 },
+{ "word": "things", "start": 67.96, "end": 68.92 },
+{ "word": "So", "start": 68.92, "end": 69.16 },
+{ "word": "we", "start": 69.16, "end": 69.40 },
+{ "word": "bleed", "start": 69.40, "end": 69.77 },
+{ "word": "a", "start": 69.77, "end": 70.06 },
+{ "word": "little", "start": 70.06, "end": 70.35 },
+{ "word": "twist", "start": 70.35, "end": 70.78 },
+{ "word": "a", "start": 70.78, "end": 71.04 },
+{ "word": "little", "start": 71.04, "end": 71.30 },
+{ "word": "Rotting", "start": 71.30, "end": 71.43 },
+{ "word": "in", "start": 71.43, "end": 71.90 },
+{ "word": "the", "start": 71.90, "end": 72.15 },
+{ "word": "valley", "start": 72.15, "end": 72.37 },
+{ "word": "of", "start": 72.37, "end": 72.80 },
+{ "word": "the", "start": 72.80, "end": 73.09 },
+{ "word": "beast", "start": 73.09, "end": 73.21 },
+{ "word": "While", "start": 73.21, "end": 73.58 },
+{ "word": "you", "start": 73.58, "end": 73.94 },
+{ "word": "build", "start": 73.94, "end": 74.87 },
+{ "word": "you", "start": 74.87, "end": 75.52 },
+{ "word": "cannot", "start": 75.52, "end": 76.17 },
+{ "word": "be", "start": 76.17, "end": 76.37 },
+{ "word": "wrong", "start": 76.37, "end": 76.57 },
+{ "word": "Oh", "start": 76.57, "end": 79.82 },
+{ "word": "Caesar", "start": 79.82, "end": 81.41 },
+{ "word": "I've", "start": 81.41, "end": 82.05 },
+{ "word": "given", "start": 82.05, "end": 82.36 },
+{ "word": "you", "start": 82.36, "end": 82.51 },
+{ "word": "my", "start": 82.51, "end": 82.66 },
+{ "word": "all", "start": 82.66, "end": 84.99 },
+{ "word": "Now", "start": 84.99, "end": 87.31 },
+{ "word": "nothing", "start": 87.31, "end": 87.99 },
+{ "word": "Nothing", "start": 87.99, "end": 88.72 },
+{ "word": "nothing", "start": 88.72, "end": 89.00 },
+{ "word": "nothing", "start": 89.00, "end": 89.24 },
+{ "word": "nothing", "start": 89.24, "end": 89.44 },
+{ "word": "[repeated nothing section]", "start": 89.44, "end": 152.21 },
+{ "word": "I'm", "start": 152.21, "end": 152.55 },
+{ "word": "nothing", "start": 152.55, "end": 153.25 },
+{ "word": "I'm", "start": 153.25, "end": 153.77 },
+{ "word": "nothing", "start": 153.77, "end": 154.28 },
+{ "word": "Want", "start": 154.28, "end": 154.63 },
+{ "word": "fire", "start": 154.63, "end": 155.23 },
+{ "word": "fire", "start": 155.23, "end": 223.01 }
+]
+Note: The section from ~1:29–2:32 is an extended repeated "nothing" passage that the transcription captures as a continuous block. The individual repetition timestamps within that span cannot be resolved at word level from the audio transcription data — only the outer boundaries (89.44s start → 152.21s end) are available. All other word timestamps are sourced directly from the aligned audio transcript.
